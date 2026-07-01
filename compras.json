@@ -1,0 +1,24 @@
+{
+  "00792282": [
+    {
+      "Fecha": "08/07/2022",
+      "Estado": "Enviado",
+      "Item": "Billetera de cuero negro BC007NN",
+      "Sku": "BC007NN",
+      "Cantidad": 1,
+      "Precio": 220.00,
+      "Total": 220.00
+    }
+  ],
+  "12345678": [
+    {
+      "Fecha": "15/09/2023",
+      "Estado": "Entregado",
+      "Item": "Billetera Premium Marrón",
+      "Sku": "BC008NN",
+      "Cantidad": 1,
+      "Precio": 250.00,
+      "Total": 250.00
+    }
+  ]
+}
